@@ -141,18 +141,7 @@ export const programs = [
 export const events = {
   upcoming: [
 
-     {
-      id: 1,
-      title: 'Business Guidance Session',
-      date: '2025-11-09',
-      time: '9:00 AM - 1:00 PM',
-      location: 'Sewa Office, Warud',
-      description: 'Discover practical strategies to elevate your business performance while nurturing team resilience and mental well-being.',
-      image: 'https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=800&auto=format&fit=crop',
-      registrationOpen: true,
-      capacity: 50,
-      categories: ['Chief Guest - Misbahuddin Sir'],
-    },
+
         {
       id: 2,
       title: 'Career Guidance Program',
@@ -192,6 +181,19 @@ export const events = {
     // },
   ],
   past: [
+
+         {
+      id: 1,
+      title: 'Business Guidance Session',
+      date: '2025-11-09',
+      time: '9:00 AM - 1:00 PM',
+      location: 'Sewa Office, Warud',
+      description: 'Discover practical strategies to elevate your business performance while nurturing team resilience and mental well-being.',
+      image: 'https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=800&auto=format&fit=crop',
+      registrationOpen: true,
+      capacity: 50,
+      categories: ['Chief Guest - Misbahuddin Sir'],
+    },
     {
       id: 4,
       title: 'Educational Conference',
