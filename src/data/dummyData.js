@@ -15,9 +15,9 @@ import SewaTeamMeeting from '../public/SewaTeamMeeting.jpg';
 import meetWmp from '../public/meetWmp.jpg';
 import eduConference from '../public/eduConference.jpg';
 import swTeamInteraction from '../public/swTeamInteraction.jpg';
-import swd2dCamp from '../public/swd2dCamp.jpg'
-
-
+import swd2dCamp from '../public/swd2dCamp.jpg';
+import teamsewa from '../public/teamsewa.jpeg';
+import sewasundayC from '../public/sewasundayC.jpeg';
 
 /**
  * Dummy data for development
@@ -54,11 +54,11 @@ export const testimonials = [
 export const programs = [
   {
     id: 1,
-    title: 'Career Guidance Workshops',
+    title: 'Career Guidance on Sundays',
     description: 'Interactive sessions helping students explore career options and make informed decisions about their future.',
     icon: '🎓',
-    duration: '2 days',
-    frequency: 'Monthly',
+    duration: '1 day',
+    frequency: 'Weekly',
     benefits: [
       'Expert mentorship',
       'Career assessment tests',
@@ -142,16 +142,30 @@ export const events = {
   upcoming: [
 
 
+            {
+      id: 1,
+      title: 'Sunday Campaign',
+      date: '2025-01-11',
+      time: '12:00 PM - 05:00 PM',
+      location: 'Warud',
+      description: 'Meet industry professionals, explore career options, and participate in interactive sessions.',
+      image: teamsewa,
+      registrationOpen: false,
+      // capacity: 200,
+      categories: ['Career', 'Education' ,'Business'],
+    },
+
+
         {
       id: 2,
       title: 'Career Guidance Program',
       date: '2025-12-21',
       time: '10:00 AM - 11:00 AM',
-      location: 'Warud Community Hall',
+      location: 'Warud',
       description: 'Meet industry professionals, explore career options, and participate in interactive sessions.',
       image: ScareerFair,
-      registrationOpen: true,
-      capacity: 200,
+      registrationOpen: false,
+      // capacity: 200,
       categories: ['Career', 'Education' ,'Business'],
     },
     // {
@@ -400,6 +414,18 @@ export const galleryImages = [
     url: swTeamInteraction,
     title: 'Meeting with Other Teams',
     category: 'Events',
+  },
+  {
+    id: 14,
+    url: teamsewa,
+    title: "Sunday Campaign",
+    category: 'Events', 
+  },
+    {
+    id: 15,
+    url: sewasundayC,
+    title: "Sunday Campaign",
+    category: 'Events', 
   },
 ];
 

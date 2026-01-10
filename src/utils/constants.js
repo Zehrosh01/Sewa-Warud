@@ -15,7 +15,7 @@ export const CONTACT_INFO = {
 
 export const SOCIAL_LINKS = {
   facebook: 'https://facebook.com/sewawarud',
-  instagram: 'https://instagram.com/sewawarud',
+  instagram: 'https://www.instagram.com/sewawarud?utm_source=qr&igsh=MXZib3R2cmhxZGo5NA==',
   twitter: 'https://twitter.com/sewawarud',
   linkedin: 'https://linkedin.com/company/sewawarud',
   youtube: 'https://youtube.com/@sewawarud',
